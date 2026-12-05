@@ -1,0 +1,17 @@
+host:TangDOU392
+time:26.10.2.19:42
+description: {
+                此为项目说明，智能区域灯光控制系统，
+                基于Arduino开发，
+                多开发板分级权重控制，
+                使用RTC模块进行时间管理，
+                OLED显示屏用于状态显示。
+
+
+}
+struct: {
+    tempdou__
+            |__Commnunication_test      //通信测试
+            |__Local_control            //本地控制系统
+            |__Project_Decsription.txt  //项目说明
+}
